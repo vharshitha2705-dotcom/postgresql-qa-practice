@@ -29,6 +29,11 @@ A 7-day hands-on PostgreSQL learning project focused on database concepts, SQL q
 - Practised extracting customer details and nested address fields.
 - Validated missing JSON keys, NULL values, HTTP response statuses and error objects.
 
+### Day 3 – SELECT Queries
+Practised SELECT, WHERE, ORDER BY, LIMIT, DISTINCT,
+LIKE, ILIKE, IN, BETWEEN and IS NULL.
+Completed 6 QA data-validation challenges.
+
 ## Project Structure
 
 - sql/ – SQL scripts
