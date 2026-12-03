@@ -34,6 +34,20 @@ Practised SELECT, WHERE, ORDER BY, LIMIT, DISTINCT,
 LIKE, ILIKE, IN, BETWEEN and IS NULL.
 Completed 6 QA data-validation challenges.
 
+### Day 4 – JOINs and Aggregate Functions
+
+**JOINs**
+- Practiced INNER JOIN and LEFT JOIN.
+- Implemented multi-table JOINs across users, orders, order_items and products.
+- Identified users without orders and orders without payment records.
+- Performed orphan record validation for product references.
+
+**Aggregate Functions**
+- Practiced COUNT, SUM, AVG, MIN and MAX.
+- Applied GROUP BY, HAVING and ORDER BY.
+- Explored conditional aggregation using PostgreSQL FILTER.
+- Performed category-wise revenue analysis using multiple-table JOINs.
+
 ## Project Structure
 
 - sql/ – SQL scripts
